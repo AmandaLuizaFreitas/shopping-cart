@@ -1,0 +1,13 @@
+{
+  "name": "carrinho-de-compra-shopee",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compara em Node.js ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
