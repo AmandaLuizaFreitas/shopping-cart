@@ -1,7 +1,8 @@
 
 # 🛒 Carrinho de Compra (Node.js)
+
 Um projeto simples desenvolvido em Node.js com o objetivo de estudar lógica de programação, manipulação de arrays e estruturas de objetos em JavaScript. O script roda diretamente pelo terminal.
----
+
 ## 🧠 Objetivos de Estudo
 Este projeto foi criado para praticar conceitos essenciais do JavaScript moderno (ES6+):
 Criação e manipulação de arrays de objetos.
